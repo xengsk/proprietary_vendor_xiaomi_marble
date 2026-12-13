@@ -4,7 +4,7 @@
     <!-- Global Brightness-Nit mapping -->
     <screenBrightnessMap>
         <point>
-            <value>0.000854597</value>
+            <value>0.00075</value>
             <nits>2.0</nits>
         </point>
         <point>
@@ -49,7 +49,56 @@
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
+    <screenBrightnessRampFastDecrease>0.7047244</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.7047244</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.05</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.05</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>2000</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
     <ambientLightHorizonLong>3000</ambientLightHorizonLong>
     <ambientLightHorizonShort>1000</ambientLightHorizonShort>
+    <evenDimmer enabled="true">
+        <transitionPoint>0.002</transitionPoint>
+        <brightnessMapping>
+            <brightnessPoint>
+                <nits>0.2</nits>
+                <backlight>0.00075</backlight>
+                <brightness>0.0</brightness>
+            </brightnessPoint>
+            <brightnessPoint>
+                <nits>2.0</nits>
+                <backlight>0.000854597</backlight>
+                <brightness>0.002</brightness>
+            </brightnessPoint>
+            <brightnessPoint>
+                <nits>500.0</nits>
+                <backlight>0.499938</backlight>
+                <brightness>0.499938</brightness>
+            </brightnessPoint>
+            <brightnessPoint>
+                <nits>1000.0</nits>
+                <backlight>1.0</backlight>
+                <brightness>1.0</brightness>
+            </brightnessPoint>
+        </brightnessMapping>
+        <luxToMinimumNitsMap>
+            <point>
+                <value>0</value>
+                <nits>0.2</nits>
+            </point>
+            <point>
+                <value>5</value>
+                <nits>0.5</nits>
+            </point>
+            <point>
+                <value>20</value>
+                <nits>1.2</nits>
+            </point>
+            <point>
+                <value>50</value>
+                <nits>2.0</nits>
+            </point>
+        </luxToMinimumNitsMap>
+    </evenDimmer>
 </displayConfiguration>
 <!-- END Adapt_MIUIAdaptFrame-->
